@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Liquid — Mental Health</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Inter:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css">
+  <!-- Lucide icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+
+
+</head>
+
+<body>
+
+  <!-- ── HEADER ─────────────────────────────────────────────── -->
+  <header class="header" role="banner">
+    <div class="header__logo">
+      <div class="header__logo-mark" aria-hidden="true">
+        <!-- Inline SVG logo — leaf/wave mark -->
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true">
+          <path d="M3 15C3 15 3 9 9 6C15 3 15 3 15 3C15 3 15 9 9 12C3 15 3 15 3 15Z" fill="currentColor"
+            opacity="0.7" />
+          <path d="M9 12C9 12 9 15 9 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+      </div>
+      <span class="header__logo-text">Liquid</span>
+    </div>
+
+    <div class="header__actions">
+      <button class="icon-btn notification-badge" aria-label="Уведомления" type="button">
+        <i data-lucide="bell" width="20" height="20"></i>
+      </button>
+
+      <button class="icon-btn" aria-label="Профиль" type="button">
+        <i data-lucide="user-round" width="20" height="20"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ── MAIN ───────────────────────────────────────────────── -->
+  <main class="main" id="main-content" role="main">
+
+    <!-- Greeting -->
+    <section aria-label="Приветствие">
+      <p class="greeting__label">Суббота, 4 апреля</p>
+      <h1 class="greeting__title">Как ты сегодня, <span>Миша?</span></h1>
+    </section>
+
+    <!-- Mood tracker card -->
+    <section aria-label="Трекер настроения">
+      <div class="mood-card">
+        <div class="mood-card__header">
+          <span class="mood-card__title">Как ты себя чувствуешь?</span>
+          <span class="mood-card__tag">Сегодня</span>
+        </div>
+        <div class="mood-track" role="group" aria-label="Выбери настроение">
+          <button class="mood-item" type="button" aria-label="Плохо">
+            <span class="mood-item__emoji" aria-hidden="true">😔</span>
+            <span class="mood-item__label">Плохо</span>
+          </button>
+          <button class="mood-item" type="button" aria-label="Тревожно">
+            <span class="mood-item__emoji" aria-hidden="true">😟</span>
+            <span class="mood-item__label">Тревожно</span>
+          </button>
+          <button class="mood-item" type="button" aria-label="Нейтрально">
+            <span class="mood-item__emoji" aria-hidden="true">😐</span>
+            <span class="mood-item__label">Нейтрально</span>
+          </button>
+          <button class="mood-item active" type="button" aria-label="Хорошо" aria-pressed="true">
+            <span class="mood-item__emoji" aria-hidden="true">🙂</span>
+            <span class="mood-item__label">Хорошо</span>
+          </button>
+          <button class="mood-item" type="button" aria-label="Отлично">
+            <span class="mood-item__emoji" aria-hidden="true">😊</span>
+            <span class="mood-item__label">Отлично</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick actions -->
+    <section aria-label="Быстрые действия">
+      <div class="section-header" style="margin-bottom: var(--spacing-sm)">
+        <h2 class="section-header__title">Действия</h2>
+      </div>
+      <div class="quick-actions">
+        <button class="quick-action" type="button">
+          <div class="quick-action__icon" aria-hidden="true">
+            <i data-lucide="mic" width="18" height="18"></i>
+          </div>
+          <div>
+            <div class="quick-action__label">Голосовая запись</div>
+            <div class="quick-action__desc">Запишем и разберём</div>
+          </div>
+        </button>
+
+        <button class="quick-action" type="button">
+          <div class="quick-action__icon" aria-hidden="true">
+            <i data-lucide="book-open" width="18" height="18"></i>
+          </div>
+          <div>
+            <div class="quick-action__label">Дневник</div>
+            <div class="quick-action__desc">CBT-практика</div>
+          </div>
+        </button>
+
+        <button class="quick-action" type="button"
+          style="--quick-icon-bg: var(--color-accent-lavender); --quick-icon-color: #7C6FC4">
+          <div class="quick-action__icon" style="background-color: var(--color-accent-lavender); color: #7C6FC4"
+            aria-hidden="true">
+            <i data-lucide="waves" width="18" height="18"></i>
+          </div>
+          <div>
+            <div class="quick-action__label">Медитация</div>
+            <div class="quick-action__desc">5 минут покоя</div>
+          </div>
+        </button>
+
+        <button class="quick-action" type="button">
+          <div class="quick-action__icon" style="background-color: var(--color-accent-peach); color: #C4836C"
+            aria-hidden="true">
+            <i data-lucide="calendar" width="18" height="18"></i>
+          </div>
+          <div>
+            <div class="quick-action__label">Сессии</div>
+            <div class="quick-action__desc">Записаться к терапевту</div>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- Recent sessions -->
+    <section aria-label="Последние записи">
+      <div class="section-header" style="margin-bottom: var(--spacing-sm)">
+        <h2 class="section-header__title">Последние записи</h2>
+        <a href="#" class="section-header__link">Все</a>
+      </div>
+
+      <div class="cards-list">
+        <button class="card" type="button" aria-label="Запись: Тревога перед встречей">
+          <div class="card__icon card__icon--green" aria-hidden="true">
+            <i data-lucide="file-audio" width="20" height="20"></i>
+          </div>
+          <div class="card__body">
+            <div class="card__title">Тревога перед встречей</div>
+            <div class="card__subtitle">Голосовая заметка · 3 мин</div>
+          </div>
+          <div class="card__meta">2 ч назад</div>
+        </button>
+
+        <button class="card" type="button" aria-label="Запись: Мысли о работе">
+          <div class="card__icon card__icon--lavender" aria-hidden="true">
+            <i data-lucide="pencil-line" width="20" height="20"></i>
+          </div>
+          <div class="card__body">
+            <div class="card__title">Мысли о работе</div>
+            <div class="card__subtitle">Дневник · CBT</div>
+          </div>
+          <div class="card__meta">Вчера</div>
+        </button>
+
+        <button class="card" type="button" aria-label="Запись: Утренняя медитация">
+          <div class="card__icon card__icon--peach" aria-hidden="true">
+            <i data-lucide="heart" width="20" height="20"></i>
+          </div>
+          <div class="card__body">
+            <div class="card__title">Утренняя медитация</div>
+            <div class="card__subtitle">Практика · 5 мин</div>
+          </div>
+          <div class="card__meta">Вчера</div>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── FAB — Floating Action Button ──────────────────────── -->
+  <button class="fab" type="button" aria-label="Новая голосовая запись">
+    <i data-lucide="mic" width="24" height="24"></i>
+  </button>
+
+  <!-- ── BOTTOM NAVBAR ──────────────────────────────────────── -->
+  <nav class="bottom-nav" role="navigation" aria-label="Основная навигация">
+    <button class="nav-item active" type="button" aria-label="Главная" aria-current="page">
+      <span class="nav-item__icon">
+        <i data-lucide="home" width="22" height="22"></i>
+        <span class="nav-item__dot" aria-hidden="true"></span>
+      </span>
+      <span class="nav-item__label">Главная</span>
+    </button>
+
+    <button class="nav-item" type="button" aria-label="Дневник">
+      <span class="nav-item__icon">
+        <i data-lucide="book-open" width="22" height="22"></i>
+        <span class="nav-item__dot" aria-hidden="true"></span>
+      </span>
+      <span class="nav-item__label">Дневник</span>
+    </button>
+
+    <!-- center placeholder for FAB -->
+    <div style="width: 56px; flex-shrink: 0;" aria-hidden="true"></div>
+
+    <button class="nav-item" type="button" aria-label="Прогресс">
+      <span class="nav-item__icon">
+        <i data-lucide="chart-line" width="22" height="22"></i>
+        <span class="nav-item__dot" aria-hidden="true"></span>
+      </span>
+      <span class="nav-item__label">Прогресс</span>
+    </button>
+
+    <button class="nav-item" type="button" aria-label="Профиль">
+      <span class="nav-item__icon">
+        <i data-lucide="user-round" width="22" height="22"></i>
+        <span class="nav-item__dot" aria-hidden="true"></span>
+      </span>
+      <span class="nav-item__label">Профиль</span>
+    </button>
+  </nav>
+
+  <script>
+    // ── Init Lucide icons
+    document.addEventListener("DOMContentLoaded", () => {
+      lucide.createIcons();
+    });
+
+    // ── Mood tracker — single select
+    const moodItems = document.querySelectorAll(".mood-item");
+    moodItems.forEach(btn => {
+      btn.addEventListener("click", () => {
+        moodItems.forEach(b => {
+          b.classList.remove("active");
+          b.removeAttribute("aria-pressed");
+        });
+        btn.classList.add("active");
+        btn.setAttribute("aria-pressed", "true");
+      });
+    });
+
+    // ── Bottom nav — tab switch
+    const navItems = document.querySelectorAll(".nav-item");
+    navItems.forEach(btn => {
+      btn.addEventListener("click", () => {
+        navItems.forEach(b => {
+          b.classList.remove("active");
+          b.removeAttribute("aria-current");
+        });
+        btn.classList.add("active");
+        btn.setAttribute("aria-current", "page");
+      });
+    });
+  </script>
+</body>
+
+</html>
